@@ -59,8 +59,8 @@ Migrated a monolithic ISP billing system to AWS with scalable infrastructure, mo
 ---
 
 ## 🌍 Connect With Me
-- LinkedIn: Add your LinkedIn link here
-- Email: Add your professional email here
+- LinkedIn: www.linkedin.com/in/eugene-masemola-bb8ba316a
+- Email: eugenesimphiwe3@gmail.com
 
 ---
 

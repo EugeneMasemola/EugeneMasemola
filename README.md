@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi there 👋 I'm Eugene Masemola
 
-<!--
-**EugeneMasemola/EugeneMasemola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cloud & DevOps Engineer | AWS | Infrastructure | AI Platforms
 
-Here are some ideas to get you started:
+I am passionate about building scalable cloud infrastructure, secure AWS environments, and modern DevOps solutions. I enjoy designing highly available systems, cloud migrations, automation, and AI-driven platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Technologies & Tools
+
+### Cloud Platforms
+- AWS EC2
+- Amazon RDS
+- Amazon VPC
+- Application Load Balancer
+- Auto Scaling
+- CloudWatch
+- IAM
+- Amazon S3
+
+### DevOps & Infrastructure
+- Docker
+- Linux
+- Git & GitHub
+- CI/CD
+- Infrastructure Monitoring
+- Networking & Security
+
+### Databases
+- MySQL
+- MariaDB
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 Cloud-Based AI Recruitment Platform
+Designed and deployed a cloud-native recruitment platform on AWS using EC2, RDS, VPC, ALB, CloudWatch, and secure networking architecture.
+
+### 🔹 AWS ISP Billing Platform Migration
+Migrated a monolithic ISP billing system to AWS with scalable infrastructure, monitoring, automated backups, and high availability architecture.
+
+---
+
+## 📚 Current Focus
+- AWS Cloud Engineering
+- DevOps Automation
+- Infrastructure as Code
+- Kubernetes & Containerization
+- Cloud Security
+- AI Infrastructure Platforms
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EugeneMasemola&show_icons=true)
+
+---
+
+## 🌍 Connect With Me
+- LinkedIn: Add your LinkedIn link here
+- Email: Add your professional email here
+
+---
+
+⭐ Always learning, building, and improving cloud solutions.

@@ -7,7 +7,11 @@ I am passionate about building scalable cloud infrastructure, secure AWS environ
 ---
 
 ## 🚀 Technologies & Tools
-
+![AWS](https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-Containers-blue?style=for-the-badge&logo=docker)
+![Linux](https://img.shields.io/badge/Linux-Server-black?style=for-the-badge&logo=linux)
+![Git](https://img.shields.io/badge/Git-Version_Control-red?style=for-the-badge&logo=git)
+![MySQL](https://img.shields.io/badge/MySQL-Database-blue?style=for-the-badge&logo=mysql)
 ### Cloud Platforms
 - AWS EC2
 - Amazon RDS
